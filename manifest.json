@@ -1,0 +1,36 @@
+{
+  "id": "/",
+  "name": "TLS Payroll",
+  "short_name": "TLS Payroll",
+  "description": "Employee payroll management for The Loop Solution — tracks salary, absent days, advances and net pay.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "orientation": "portrait-primary",
+  "lang": "en",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "This Month",
+      "short_name": "This Month",
+      "description": "Open current month payroll",
+      "url": "/"
+    }
+  ]
+}
